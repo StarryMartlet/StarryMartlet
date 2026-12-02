@@ -1,13 +1,25 @@
 # hi, I'm Karina 👋
 
-Python developer based in London.
-I build tools with real data — NASA APIs, system automation, things that actually do something.
+Aspiring **Data Engineer** based in London, studying **BSc (Hons) Computing & IT (Computer Science)** at The Open University.
+I'm interested in data pipelines, cyber security and machine learning — and I like building things with real data.
 
-### what I'm building
+### 🛠️ what I'm learning
 
-- [**space-weather-dashboard**](https://github.com/StarryMartlet/space-weather-dashboard) — real-time tracker of solar flares and geomagnetic storms using NASA & NOAA data
-- [**it-support-toolkit**](https://github.com/StarryMartlet/it-support-toolkit) — Python scripts for IT support automation
-- [**cosmic-blaster**](https://github.com/StarryMartlet/cosmic-blaster) — pixel space shooter built with Pygame
+- **SQL** and **Python** for data work
+- **Power BI** for dashboards and reporting
+- **Azure** data fundamentals (DP-900)
+- **Cyber Security** — starting OU module TM256 in February 2027
+
+### 🚀 projects
+
+- [**cosmic-blaster**](https://github.com/StarryMartlet/cosmic-blaster) — pixel space shooter built with Python & Pygame ✅
+- **space-weather-dashboard** — tracking solar flares and geomagnetic storms with NASA & NOAA data *(in progress)*
+
+### 🎯 next up
+
+- an end-to-end data pipeline with SQL + Python
+- a Power BI dashboard built on open data
+- a security log analysis project
 
 ### about me
 
@@ -19,4 +31,4 @@ I build tools with real data — NASA APIs, system automation, things that actua
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karina_Bahrii-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karina-bahrii-b737a63b3/)
 
-*"We are made of star-stuff." — Carl Sagan*
+> "We are made of star-stuff." — Carl Sagan
