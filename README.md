@@ -7,11 +7,11 @@ I'm interested in data pipelines, cyber security and machine learning — and I 
 
 - **SQL** and **Python** for data work
 - **Power BI** for dashboards and reporting
-- **Azure** data fundamentals (DP-900)
 - **Cyber Security** — starting OU module TM256 in February 2027
 
 ### 🚀 projects
 
+- [**study-tracker**](https://github.com/StarryMartlet/study-tracker) — daily study discipline tracker with streaks, heatmap, charts and CSV export for Power BI · [live app](https://starrymartlet.github.io/study-tracker/)
 - [**cosmic-blaster**](https://github.com/StarryMartlet/cosmic-blaster) — pixel space shooter built with Python & Pygame ✅
 - **space-weather-dashboard** — tracking solar flares and geomagnetic storms with NASA & NOAA data *(in progress)*
 
