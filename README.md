@@ -11,7 +11,7 @@ I'm interested in data pipelines, cyber security and machine learning — and I 
 
 ### 🚀 projects
 
-- [**study-tracker**](https://github.com/StarryMartlet/study-tracker) — daily study discipline tracker with streaks, heatmap, charts and CSV export for Power BI · [live app](https://starrymartlet.github.io/study-tracker/)
+- [**study-tracker**](https://github.com/StarryMartlet/study-tracker) — study discipline tracker built with Python, SQL (SQLite) and Streamlit: streaks, heatmap, charts and CSV export for Power BI
 - [**cosmic-blaster**](https://github.com/StarryMartlet/cosmic-blaster) — pixel space shooter built with Python & Pygame ✅
 - **space-weather-dashboard** — tracking solar flares and geomagnetic storms with NASA & NOAA data *(in progress)*
 
